@@ -3,10 +3,10 @@
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:enm1="https://soap.api.nav.gov.hu/definitions/model/2.0/altalanos_iranyitoszam"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/VHJOV/12.0.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/VHJOV/13.0.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/VHJOV/12.0.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/VHJOV/13.0.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -275,7 +275,7 @@
                   maxOccurs="unbounded"
                   meta:metaType="AttachmentMetaType">
             <annotation>
-               <documentation>EMEGKER (EMEGKERH) csatolmányai; File Extensions:PDF;ZIP;BMP;JPG;JPEG;GIF;TIF;PNG;XML</documentation>
+               <documentation>VHJOV; File Extensions:PDF;ZIP;BMP;JPG;JPEG;GIF;TIF;PNG;XML</documentation>
             </annotation>
          </element>
       </sequence>
@@ -520,7 +520,7 @@
                   type="tns:Enum_VHJOV_0A0001D0010AA"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Kérem a visszaigazolás módosítását (M) (A10)</documentation>
+               <documentation>Kérem a visszaigazolás módosítását (M) (A10) jelölőnégyzet, lásd kitöltési útmutató (A10)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001D0011AA"
@@ -754,7 +754,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>A letiltás foganatba vétele megtörtént (A21)</documentation>
+               <documentation>A letiltás foganatba vétele megtörtént (A21) jelölőnégyzet, lásd kitöltési útmutató (A21)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0021BA"
@@ -784,14 +784,14 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző (A22)</documentation>
+               <documentation>Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző (A22) jelölőnégyzet, lásd kitöltési útmutató (A22)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0022BA"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(B22)</documentation>
+               <documentation>Levonás jogcíme szabadon gépelhető rész (B22) lásd kitöltési útmutató. (B22)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
@@ -828,7 +828,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Az adózó munkaviszonya megszűnt (A23)</documentation>
+               <documentation>Az adózó munkaviszonya megszűnt (A23) jelölőnégyzet, lásd kitöltési útmutató (A23)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0023BA"
@@ -836,7 +836,7 @@
                   type="xs:date"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(B23)</documentation>
+               <documentation>Dátum mező (B23) lásd kitöltési útmutató (B23)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0023CA"
@@ -844,14 +844,14 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Tudomásunk szerint az adózó új munkahelye (C23)</documentation>
+               <documentation>Tudomásunk szerint az adózó új munkahelye (C23) jelölőnégyzet, lásd kitöltési útmutató (C23)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0023DA"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(D23)</documentation>
+               <documentation>Az új munkahely megnevezése szabadon gépelhető rész (D23) lásd kitöltési útmutató (D23)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
@@ -866,7 +866,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Az adózó új munkahelyét nem ismerjük. (F23)</documentation>
+               <documentation>Az adózó új munkahelyét nem ismerjük. (F23) jelölőnégyzet, lásd kitöltési útmutató (F23)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0024AA"
@@ -874,7 +874,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>- mert adózó előttünk ismeretlen. (A24)</documentation>
+               <documentation>A letiltás foganatosítására nincs mód, - mert adózó előttünk ismeretlen (A24) jelölőnégyzet, lásd kitöltési útmutató (A24)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F50000A"
@@ -882,7 +882,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>- mivel nem éri el a minimálbér nettó összegének 60%-át. (B24)</documentation>
+               <documentation>A letiltás foganatosítására nincs mód, - mivel nem éri el a minimálbér nettó összegének 60%-át. (B24) jelölőnégyzet, lásd kitöltési útmutató (B24)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F50001A"
@@ -890,7 +890,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>- mert kizárólag végrehajtás alól mentes ellátásban részesül. (C24)</documentation>
+               <documentation>A letiltás foganatosítására nincs mód, - mert kizárólag végrehajtás alól mentes ellátásban részesül. (C24) jelölőnégyzet, lásd kitöltési útmutató (C24)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F50002A"
@@ -898,7 +898,7 @@
                   type="xs:boolean"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>- mert az adózó elhunyt. (D24)</documentation>
+               <documentation>A letiltás foganatosítására nincs mód, - mert az adózó elhunyt. (D24) jelölőnégyzet, lásd kitöltési útmutató (D24)</documentation>
             </annotation>
          </element>
          <element name="Field_0A0001F0025AA"

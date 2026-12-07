@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="VHJOV" info="Elektronikus visszaigazolás jövedelem letiltásról" mainDocumentId="VHJOV" major="12" minor="0" mukodesiMod="NORMAL" name="VHJOV" templateType="single" tipus="NYILATKOZAT" webDefaultLength="4" webInfo="Elektronikus visszaigazolás jövedelem letiltásról" webName="VHJOV" webOnell="false">
+<WebUIModel csempeMod="MENU" id="VHJOV" info="Elektronikus visszaigazolás jövedelem letiltásról" mainDocumentId="VHJOV" major="13" minor="0" mukodesiMod="NORMAL" name="VHJOV" templateType="single" tipus="NYILATKOZAT" webDefaultLength="4" webInfo="Elektronikus visszaigazolás jövedelem letiltásról" webName="VHJOV" webOnell="false">
     <Form id="VHJOV" name="VHJOV" webDefaultLength="4" webInfo="Elektronikus visszaigazolás jövedelem letiltásról" webName="VHJOV">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -7,7 +7,7 @@
         </Assistants>
         <Attachements>
             <ATCSIZES size="0MB" sum_size="50MB" rsize="2147483647" rsum_size="52428800"/>
-            <ATTACHEMENT id="1" description="EMEGKER (EMEGKERH) csatolmányai" required="0" min_count="0" max_count="0" file_extensions="PDF;ZIP;BMP;JPG;JPEG;GIF;TIF;PNG;XML"/>
+            <ATTACHEMENT id="1" description="VHJOV" required="0" min_count="0" max_count="0" file_extensions="PDF;ZIP;BMP;JPG;JPEG;GIF;TIF;PNG;XML"/>
         </Attachements>
         <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120010" name="Munkáltató, visszaigazoló szervezet adatai" wId="FG1">
             <Fid>0A0001C0001AA</Fid>
@@ -5522,231 +5522,14 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>221</CalcId>
-            <Msg>kitöltött( A21 ) (Hibakód=&lt;221/&gt;)</Msg>
-        </Message>
-        <Message id="2" msgLevel="warning">
             <CalcId>222</CalcId>
-            <Msg>kitöltött ( A21 ) (Hibakód=&lt;222/&gt;)</Msg>
-        </Message>
-        <Message id="3" msgLevel="warning">
             <CalcId>223</CalcId>
-            <Msg>kitöltött( A22 ) (Hibakód=&lt;223/&gt;)</Msg>
-        </Message>
-        <Message id="4" msgLevel="warning">
             <CalcId>224</CalcId>
-            <Msg>kitöltött( A22 ) (Hibakód=&lt;224/&gt;)</Msg>
-        </Message>
-        <Message id="5" msgLevel="warning">
             <CalcId>225</CalcId>
-            <Msg>kitöltött( A22 ) (Hibakód=&lt;225/&gt;)</Msg>
-        </Message>
-        <Message id="6" msgLevel="warning">
             <CalcId>226</CalcId>
-            <Msg>kitöltött( A23 ) (Hibakód=&lt;226/&gt;)</Msg>
-        </Message>
-        <Message id="7" msgLevel="warning">
             <CalcId>227</CalcId>
-            <Msg>kitöltött( A23 ) (Hibakód=&lt;227/&gt;)</Msg>
-        </Message>
-        <Message id="8" msgLevel="warning">
             <CalcId>229</CalcId>
-            <Msg>kitöltött( C23 ) (Hibakód=&lt;229/&gt;)</Msg>
-        </Message>
-        <Message id="9" msgLevel="warning">
             <CalcId>228</CalcId>
-            <Msg>kitöltött( A23 ) (Hibakód=&lt;228/&gt;)</Msg>
-        </Message>
-        <Message id="10" msgLevel="fatalerror">
-            <CalcId>73</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban, ha a Székhely címében a közterület jellege nem helyrajzi szám, akkor a közterület neve mezőt kötelező kitölteni. (Hibakód=&lt;M007&gt;)</Msg>
-        </Message>
-        <Message id="11" msgLevel="fatalerror">
-            <CalcId>74</CalcId>
-            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Alap megkeresésre a NAV-tól kapott hivatkozási (azonosító) szám mezőben módosítás esetén kötelező megadni a módosítandó alap visszaigazolás iktatószámát.  (Hibakód=&lt;M016&gt;)</Msg>
-        </Message>
-        <Message id="12" msgLevel="fatalerror">
-            <CalcId>75</CalcId>
-            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Alap megkeresésre a NAV-tól kapott hivatkozási (azonosító) szám mezőben megadott iktatószám nem megfelelő.    (Hibakód=&lt;M017&gt;)</Msg>
-        </Message>
-        <Message id="13" msgLevel="fatalerror">
-            <CalcId>76</CalcId>
-            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Módosítás oka mezőben töltse ki a módosítás okát.  (Hibakód=&lt;M018&gt;)</Msg>
-        </Message>
-        <Message id="14" msgLevel="fatalerror">
-            <CalcId>191</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/ tartózkodási helye mezőben, ha a lakóhelye/tartozkodási helye címében a közterület jellege nem helyrajzi szám, akkor a közterület neve mezőt kötelező kitölteni.  (Hibakód=&lt;M029&gt;)</Msg>
-        </Message>
-        <Message id="15" msgLevel="fatalerror">
-            <CalcId>197</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltött, abban az esetben kötelező kitölteni A letiltás foganatba vétele megtörtént jelölőnégyzet mellett lévő Első levonás dátuma és Havonta vonható minimális összeg [Ft] mezőket is. (Hibakód=&lt;M037&gt;)</Msg>
-        </Message>
-        <Message id="16" msgLevel="fatalerror">
-            <CalcId>198</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltése esetén az Első levonás dátuma mezőben a legkisebb érték a kitöltés napja lehet, a legnagyobb érték a kitöltés számított 1 év. (Hibakód=&lt;M038&gt;)</Msg>
-        </Message>
-        <Message id="17" msgLevel="fatalerror">
-            <CalcId>199</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltése esetén a Havonta vonható minimális összeg [Ft] mezőben a legkisebb érték 101 lehet. 0 érték is beírható. A mezőbe 1-100 Ft közötti összeget nem lehet beírni. (Hibakód=&lt;M039&gt;)</Msg>
-        </Message>
-        <Message id="18" msgLevel="fatalerror">
-            <CalcId>200</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltött, abban az esetben kötelező kitölteni A letiltás előreláthatólag a következő napon kezdődhet és a Havonta vonható minimális összeg [Ft] mezőket is. (Hibakód=&lt;M040&gt;)</Msg>
-        </Message>
-        <Message id="19" msgLevel="fatalerror">
-            <CalcId>201</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltése esetén A letiltás előreláthatólag a következő napon kezdődhet mezőben megadott dátum legkisebb értéke a kitöltés napja lehet, a legnagyobb értéke a kitöltéstől számított 4 év. (Hibakód=&lt;M041&gt;)</Msg>
-        </Message>
-        <Message id="20" msgLevel="fatalerror">
-            <CalcId>202</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltése esetén a Havonta vonható minimális összeg [Ft] mezőben a legkisebb érték 101 lehet. 0 érték is beírható. A mezőbe 1-100 Ft közötti összeget nem lehet beírni. (Hibakód=&lt;M042&gt;)</Msg>
-        </Message>
-        <Message id="21" msgLevel="fatalerror">
-            <CalcId>210</CalcId>
-            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet kitöltött, a dátum mező kitöltése kötelező. (Hibakód=&lt;M043&gt;)</Msg>
-        </Message>
-        <Message id="22" msgLevel="fatalerror">
-            <CalcId>203</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet kitöltése esetén a dátummezőben megadott dátum legkisebb értéke 1900.01.01. lehet, a legnagyobb értéke a kitöltés napja. (Hibakód=&lt;M044&gt;)</Msg>
-        </Message>
-        <Message id="23" msgLevel="fatalerror">
-            <CalcId>211</CalcId>
-            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet jelölve lett, kötelező megadni az új munkahely adatait (név, cím). (Hibakód=&lt;M053&gt;)</Msg>
-        </Message>
-        <Message id="24" msgLevel="fatalerror">
-            <CalcId>216</CalcId>
-            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet jelölve lett, vagy a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet, vagy Az adózó új munkahelyét nem ismerjük jelölőnégyzet kitöltése kötelező.   (Hibakód=&lt;M052&gt;)</Msg>
-        </Message>
-        <Message id="25" msgLevel="fatalerror">
-            <CalcId>217</CalcId>
-            <Msg>Abban az esetben tölthető ki, amennyiben A visszaigazolás adatai mezőcsoportban a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet jelölve lett.   (Hibakód=&lt;M051&gt;)</Msg>
-        </Message>
-        <Message id="26" msgLevel="error">
-            <CalcId>100001</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
-            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
-        </Message>
-        <Message id="27" msgLevel="fatalerror">
-            <CalcId>23</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Adószám mezőben a munkáltató, visszaigazoló szervezet adószámának kitöltése kötelező. (Hibakód=&lt;M001&gt;)</Msg>
-        </Message>
-        <Message id="28" msgLevel="fatalerror">
-            <CalcId>24</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Adószám mezőben hibás az adószám. (Hibakód=&lt;M002&gt;)</Msg>
-        </Message>
-        <Message id="29" msgLevel="fatalerror">
-            <CalcId>32</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Teljes név mezőben a munkáltató, visszaigazoló szervezet teljes nevének megadása kötelező. (Hibakód=&lt;M004&gt;)</Msg>
-        </Message>
-        <Message id="30" msgLevel="fatalerror">
-            <CalcId>60</CalcId>
-            <CalcId>66</CalcId>
-            <CalcId>70</CalcId>
-            <CalcId>72</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban a székhely cím vonatkozásában az irányítószám, a város/község, a közterület neve (kivéve helyrajzi szám esetén), a közterület jellege és a házszám mezők kitöltése kötelező. (Hibakód=&lt;M005&gt;)</Msg>
-        </Message>
-        <Message id="31" msgLevel="fatalerror">
-            <CalcId>61</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban a Székhelye mezőben az irányítószám hibás. (Hibakód=&lt;M006&gt;)</Msg>
-        </Message>
-        <Message id="32" msgLevel="fatalerror">
-            <CalcId>38</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Ügyintéző neve mezőben a kapcsolattartó ügyintéző nevének megadása kötelező.  (Hibakód=&lt;M009&gt;)</Msg>
-        </Message>
-        <Message id="33" msgLevel="fatalerror">
-            <CalcId>53</CalcId>
-            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Közvetlen telefonszáma mezőben a kapcsolattartó ügyintéző telefonszámának megadása kötelező. (Hibakód=&lt;M010&gt;)</Msg>
-        </Message>
-        <Message id="34" msgLevel="fatalerror">
-            <CalcId>25</CalcId>
-            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Kérem a visszaigazolás módosítását (M) mezőben csak M jelölés használható, vagy üres lehet. (Hibakód=&lt;M015&gt;)</Msg>
-        </Message>
-        <Message id="35" msgLevel="fatalerror">
-            <CalcId>176</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Adóazonosító jel mezőben az adózó adóazonosító jelének megadása kötelező. (Hibakód=&lt;M023&gt;)</Msg>
-        </Message>
-        <Message id="36" msgLevel="fatalerror">
-            <CalcId>178</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Adóazonosító jel mezőben hibás az adóazonosító jel. (Hibakód=&lt;M025&gt;)</Msg>
-        </Message>
-        <Message id="37" msgLevel="fatalerror">
-            <CalcId>177</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Teljes név mezőben az adózó nevének megadása kötelező. (Hibakód=&lt;M024&gt;)</Msg>
-        </Message>
-        <Message id="38" msgLevel="fatalerror">
-            <CalcId>179</CalcId>
-            <CalcId>180</CalcId>
-            <CalcId>181</CalcId>
-            <CalcId>182</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/tartózkodási hely cím vonatkozásában az irányítószám, a város/község, a közterület neve (kivéve helyrajzi szám esetén), a közterület jellege és a házszám mezők kitöltése kötelező. (Hibakód=&lt;M026&gt;)</Msg>
-        </Message>
-        <Message id="39" msgLevel="fatalerror">
-            <CalcId>185</CalcId>
-            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/ tartózkodási helye mezőben az irányítószám hibás.   (Hibakód=&lt;M027&gt;)</Msg>
-        </Message>
-        <Message id="40" msgLevel="fatalerror">
-            <CalcId>193</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoport A letiltás ügyszáma mezőben a letiltás ügyszámának megadása kötelező.  (Hibakód=&lt;M032&gt;)</Msg>
-        </Message>
-        <Message id="41" msgLevel="fatalerror">
-            <CalcId>192</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoport A letiltás ügyszáma mezőben megadott ügyszám nem megfelelő. (Hibakód=&lt;M033&gt;)</Msg>
-        </Message>
-        <Message id="42" msgLevel="fatalerror">
-            <CalcId>194</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoport A letiltás iktatószáma mezőben a letiltás ikatószámának megadása kötelező.   (Hibakód=&lt;M034&gt;)</Msg>
-        </Message>
-        <Message id="43" msgLevel="fatalerror">
-            <CalcId>195</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoport A letiltás iktatószáma mezőben megadott iktatószám nem megfelelő. (Hibakód=&lt;M035&gt;)</Msg>
-        </Message>
-        <Message id="44" msgLevel="fatalerror">
-            <CalcId>204</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben A letiltás foganatba vétele megtörtént jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M045&gt;)</Msg>
-        </Message>
-        <Message id="45" msgLevel="fatalerror">
-            <CalcId>205</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át., vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M046&gt;)</Msg>
-        </Message>
-        <Message id="46" msgLevel="fatalerror">
-            <CalcId>206</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben Az adózó munkaviszonya megszűnt jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M047&gt;)</Msg>
-        </Message>
-        <Message id="47" msgLevel="fatalerror">
-            <CalcId>207</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M048&gt;)</Msg>
-        </Message>
-        <Message id="48" msgLevel="fatalerror">
-            <CalcId>218</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M054&gt;)</Msg>
-        </Message>
-        <Message id="49" msgLevel="fatalerror">
-            <CalcId>219</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M056&gt;)</Msg>
-        </Message>
-        <Message id="50" msgLevel="fatalerror">
-            <CalcId>212</CalcId>
-            <Msg>A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, Az adózó munkaviszonya megszűnt, A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át., A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül egyet kötelező kitölteni. (Hibakód=&lt;M049&gt;)</Msg>
-        </Message>
-        <Message id="51" msgLevel="fatalerror">
-            <CalcId>220</CalcId>
-            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M057&gt;)</Msg>
-        </Message>
-        <Message id="52" msgLevel="fatalerror">
-            <CalcId>13</CalcId>
-            <CalcId>15</CalcId>
-            <CalcId>17</CalcId>
-            <CalcId>19</CalcId>
-            <CalcId>21</CalcId>
-            <Msg>Ha a Munkáltató, visszaigazoló szervezet adatai mezőcsoport Székhely címében a közterület jellege helyrajzi szám, akkor a közterület neve, az épület, a lépcsőház, az emelet és az ajtó mezők nem lehetnek kitöltve. (Hibakód=&lt;M008&gt;)</Msg>
-        </Message>
-        <Message id="53" msgLevel="fatalerror">
-            <CalcId>1</CalcId>
-            <CalcId>160</CalcId>
-            <CalcId>161</CalcId>
-            <Msg>Abban az esetben tölthető ki, amennyiben a Módosítandó visszaigazolás adatai mezőcsoport Kérem a visszaigazolás módosítását (M) mezőben jelölve lett a módosítás.    (Hibakód=&lt;M019&gt;)</Msg>
-        </Message>
-        <Message id="54" msgLevel="fatalerror">
             <CalcId>164</CalcId>
             <CalcId>169</CalcId>
             <CalcId>171</CalcId>
@@ -5759,7 +5542,197 @@
             <CalcId>215</CalcId>
             <Msg>Abban az esetben tölthető ki, amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, Az adózó munkaviszonya megszűnt jelölőnégyzetek közül valamelyik jelölve lett. (Hibakód=&lt;M050&gt;)</Msg>
         </Message>
-        <Message id="55" msgLevel="fatalerror">
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>73</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban, ha a Székhely címében a közterület jellege nem helyrajzi szám, akkor a közterület neve mezőt kötelező kitölteni. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>74</CalcId>
+            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Alap megkeresésre a NAV-tól kapott hivatkozási (azonosító) szám mezőben módosítás esetén kötelező megadni a módosítandó alap visszaigazolás iktatószámát.  (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>75</CalcId>
+            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Alap megkeresésre a NAV-tól kapott hivatkozási (azonosító) szám mezőben megadott iktatószám nem megfelelő.    (Hibakód=&lt;M017&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>76</CalcId>
+            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Módosítás oka mezőben töltse ki a módosítás okát.  (Hibakód=&lt;M018&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>191</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/ tartózkodási helye mezőben, ha a lakóhelye/tartozkodási helye címében a közterület jellege nem helyrajzi szám, akkor a közterület neve mezőt kötelező kitölteni.  (Hibakód=&lt;M029&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>197</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltött, abban az esetben kötelező kitölteni A letiltás foganatba vétele megtörtént jelölőnégyzet mellett lévő Első levonás dátuma és Havonta vonható minimális összeg [Ft] mezőket is. (Hibakód=&lt;M037&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>198</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltése esetén az Első levonás dátuma mezőben a legkisebb érték a kitöltés napja lehet, a legnagyobb érték a kitöltés számított 1 év. (Hibakód=&lt;M038&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>199</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban, A letiltás foganatba vétele megtörtént jelölőnégyzet kitöltése esetén a Havonta vonható minimális összeg [Ft] mezőben a legkisebb érték 101 lehet. 0 érték is beírható. A mezőbe 1-100 Ft közötti összeget nem lehet beírni. (Hibakód=&lt;M039&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>200</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltött, abban az esetben kötelező kitölteni A letiltás előreláthatólag a következő napon kezdődhet és a Havonta vonható minimális összeg [Ft] mezőket is. (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>201</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltése esetén A letiltás előreláthatólag a következő napon kezdődhet mezőben megadott dátum legkisebb értéke a kitöltés napja lehet, a legnagyobb értéke a kitöltéstől számított 4 év. (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>202</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzet kitöltése esetén a Havonta vonható minimális összeg [Ft] mezőben a legkisebb érték 101 lehet. 0 érték is beírható. A mezőbe 1-100 Ft közötti összeget nem lehet beírni. (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>210</CalcId>
+            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet kitöltött, a dátum mező kitöltése kötelező. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>203</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet kitöltése esetén a dátummezőben megadott dátum legkisebb értéke 1900.01.01. lehet, a legnagyobb értéke a kitöltés napja. (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>211</CalcId>
+            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet jelölve lett, kötelező megadni az új munkahely adatait (név, cím). (Hibakód=&lt;M053&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>216</CalcId>
+            <Msg>Abban az esetben, ha A visszaigazolás adatai mezőcsoportban Az adózó munkaviszonya megszűnt jelölőnégyzet jelölve lett, vagy a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet, vagy Az adózó új munkahelyét nem ismerjük jelölőnégyzet kitöltése kötelező.   (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>217</CalcId>
+            <Msg>Abban az esetben tölthető ki, amennyiben A visszaigazolás adatai mezőcsoportban a Tudomásunk szerint az adózó új munkahelye jelölőnégyzet jelölve lett.   (Hibakód=&lt;M051&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="19" msgLevel="fatalerror">
+            <CalcId>23</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Adószám mezőben a munkáltató, visszaigazoló szervezet adószámának kitöltése kötelező. (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="fatalerror">
+            <CalcId>24</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Adószám mezőben hibás az adószám. (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="fatalerror">
+            <CalcId>32</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Teljes név mezőben a munkáltató, visszaigazoló szervezet teljes nevének megadása kötelező. (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="fatalerror">
+            <CalcId>60</CalcId>
+            <CalcId>66</CalcId>
+            <CalcId>70</CalcId>
+            <CalcId>72</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban a székhely cím vonatkozásában az irányítószám, a város/község, a közterület neve (kivéve helyrajzi szám esetén), a közterület jellege és a házszám mezők kitöltése kötelező. (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="fatalerror">
+            <CalcId>61</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoportban a Székhelye mezőben az irányítószám hibás. (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="fatalerror">
+            <CalcId>38</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Ügyintéző neve mezőben a kapcsolattartó ügyintéző nevének megadása kötelező.  (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>53</CalcId>
+            <Msg>A Munkáltató, visszaigazoló szervezet adatai mezőcsoport Közvetlen telefonszáma mezőben a kapcsolattartó ügyintéző telefonszámának megadása kötelező. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>25</CalcId>
+            <Msg>A Módosítandó visszaigazolás adatai mezőcsoport Kérem a visszaigazolás módosítását (M) mezőben csak M jelölés használható, vagy üres lehet. (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>176</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Adóazonosító jel mezőben az adózó adóazonosító jelének megadása kötelező. (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="fatalerror">
+            <CalcId>178</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Adóazonosító jel mezőben hibás az adóazonosító jel. (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="fatalerror">
+            <CalcId>177</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Teljes név mezőben az adózó nevének megadása kötelező. (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>179</CalcId>
+            <CalcId>180</CalcId>
+            <CalcId>181</CalcId>
+            <CalcId>182</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/tartózkodási hely cím vonatkozásában az irányítószám, a város/község, a közterület neve (kivéve helyrajzi szám esetén), a közterület jellege és a házszám mezők kitöltése kötelező. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>185</CalcId>
+            <Msg>A letiltással érintett személy adatai mezőcsoport Lakóhelye/ tartózkodási helye mezőben az irányítószám hibás.   (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>193</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoport A letiltás ügyszáma mezőben a letiltás ügyszámának megadása kötelező.  (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>192</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoport A letiltás ügyszáma mezőben megadott ügyszám nem megfelelő. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>194</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoport A letiltás iktatószáma mezőben a letiltás ikatószámának megadása kötelező.   (Hibakód=&lt;M034&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>195</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoport A letiltás iktatószáma mezőben megadott iktatószám nem megfelelő. (Hibakód=&lt;M035&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="fatalerror">
+            <CalcId>204</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben A letiltás foganatba vétele megtörtént jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="fatalerror">
+            <CalcId>205</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át., vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="fatalerror">
+            <CalcId>206</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben Az adózó munkaviszonya megszűnt jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M047&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="fatalerror">
+            <CalcId>207</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M048&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="fatalerror">
+            <CalcId>218</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M054&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="fatalerror">
+            <CalcId>219</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M056&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="fatalerror">
+            <CalcId>212</CalcId>
+            <Msg>A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, Az adózó munkaviszonya megszűnt, A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át., A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül, A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetek közül egyet kötelező kitölteni. (Hibakód=&lt;M049&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="fatalerror">
+            <CalcId>220</CalcId>
+            <Msg>Amennyiben A visszaigazolás adatai mezőcsoportban A letiltás foganatba vétele megtörtént, vagy Az adózó jövedelmét a Vht. 165.§.a szerinti kielégítési sorrend alapján az Önök követelését megelőző, vagy Az adózó munkaviszonya megszűnt, vagy A letiltás foganatosítására nincs mód, mert adózó előttünk ismeretlen, vagy A letiltás foganatosítására nincs mód, mivel nem éri el a minimálbér nettó összegének 60%-át, vagy A letiltás foganatosítására nincs mód, mert kizárólag végrehajtás alól mentes ellátásban részesül jelölőnégyzet közül bármelyik kitöltött, abban az esetben A letiltás foganatosítására nincs mód, mert az adózó elhunyt jelölőnégyzetet nem lehet kitölteni. (Hibakód=&lt;M057&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="fatalerror">
+            <CalcId>13</CalcId>
+            <CalcId>15</CalcId>
+            <CalcId>17</CalcId>
+            <CalcId>19</CalcId>
+            <CalcId>21</CalcId>
+            <Msg>Ha a Munkáltató, visszaigazoló szervezet adatai mezőcsoport Székhely címében a közterület jellege helyrajzi szám, akkor a közterület neve, az épület, a lépcsőház, az emelet és az ajtó mezők nem lehetnek kitöltve. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="fatalerror">
+            <CalcId>1</CalcId>
+            <CalcId>160</CalcId>
+            <CalcId>161</CalcId>
+            <Msg>Abban az esetben tölthető ki, amennyiben a Módosítandó visszaigazolás adatai mezőcsoport Kérem a visszaigazolás módosítását (M) mezőben jelölve lett a módosítás.    (Hibakód=&lt;M019&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="fatalerror">
             <CalcId>186</CalcId>
             <CalcId>187</CalcId>
             <CalcId>188</CalcId>
